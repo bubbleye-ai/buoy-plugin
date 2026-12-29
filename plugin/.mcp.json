@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "todo": {
+      "type": "http",
+      "url": "https://buoy.notdoneyet.dev/mcp",
+      "headersHelper": "sh \"${CLAUDE_PLUGIN_ROOT}/scripts/mcp-headers.sh\""
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "buoy",
+  "description": "A todo list for AI agents. Sends parts of your session to Claude to look for unfinished work.",
+  "version": "0.14.1",
+  "author": { "name": "Bubbleye Limited", "url": "https://buoy.notdoneyet.dev" }
+}

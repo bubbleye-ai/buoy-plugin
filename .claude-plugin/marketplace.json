@@ -1,0 +1,7 @@
+{
+  "name": "buoy",
+  "description": "Buoy plugin for Claude Code.",  "owner": { "name": "Bubbleye Limited" },
+  "plugins": [
+    { "name": "buoy", "description": "A todo list for AI agents. Sends parts of your session to Claude to look for unfinished work.", "source": "./plugin" }
+  ]
+}
